@@ -1,0 +1,292 @@
+/* ================================================================
+   Nayan Computers – Mobile Stylesheet (mobile.css)
+   Loaded ONLY when screen width <= 768px.
+   Overrides and supplements styles.css for phone & tablet views.
+================================================================ */
+
+
+/* ----------------------------------------------------------------
+   NAVIGATION – Mobile Hamburger Menu
+---------------------------------------------------------------- */
+
+/* Show hamburger icon on mobile */
+.hamburger {
+  display: flex;
+  z-index: 1100;
+}
+
+/* The hidden checkbox drives the menu open/close state */
+.nav-toggle:checked ~ .nav-menu {
+  display: flex;
+}
+
+/* Hamburger animation when checked (X shape) */
+.nav-toggle:checked ~ .hamburger span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.nav-toggle:checked ~ .hamburger span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle:checked ~ .hamburger span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Mobile nav menu – hidden by default, shown when hamburger checked */
+.nav-menu {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--navy-dark);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  z-index: 1050;
+  padding: 40px 24px;
+}
+
+.nav-link {
+  font-size: 1.3rem;
+  padding: 14px 32px;
+  width: 100%;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.nav-cta {
+  font-size: 1rem;
+  padding: 14px 32px;
+  margin-left: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.nav-container {
+  padding: 0 16px;
+  height: 60px;
+}
+
+.logo-text {
+  font-size: 1rem;
+}
+
+.logo-img {
+  height: 36px;
+}
+
+
+/* ----------------------------------------------------------------
+   CAROUSEL – Mobile adjustments
+---------------------------------------------------------------- */
+
+.carousel {
+  height: 300px;
+  margin-top: 90px; /* offset for mobile navbar */
+}
+
+.logo-img {
+  height: 72px;
+}
+
+.nav-container {
+  height: 90px;
+}
+
+.slide-caption {
+  padding: 20px 20px;
+}
+
+.slide-caption h2 {
+  font-size: 1.3rem;
+  margin-bottom: 6px;
+}
+
+.slide-caption p {
+  font-size: .88rem;
+  margin-bottom: 14px;
+}
+
+.btn-primary {
+  padding: 10px 20px;
+  font-size: .85rem;
+}
+
+
+/* ----------------------------------------------------------------
+   WELCOME BANNER – Mobile
+---------------------------------------------------------------- */
+
+.welcome-banner {
+  padding: 40px 0;
+}
+
+.welcome-title {
+  font-size: 1.65rem;
+  margin-bottom: 12px;
+}
+
+.welcome-sub {
+  font-size: .95rem;
+  margin-bottom: 24px;
+}
+
+.welcome-badges {
+  gap: 10px;
+}
+
+.badge {
+  font-size: .82rem;
+  padding: 8px 14px;
+}
+
+
+/* ----------------------------------------------------------------
+   REVIEWS – Mobile: single column
+---------------------------------------------------------------- */
+
+.reviews-section {
+  padding: 48px 0;
+}
+
+.reviews-grid {
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.review-card {
+  padding: 22px;
+}
+
+.review-text {
+  font-size: .9rem;
+}
+
+
+/* ----------------------------------------------------------------
+   SERVICES – Mobile: single column
+---------------------------------------------------------------- */
+
+.section-services {
+  padding: 48px 0;
+}
+
+.services-grid {
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.service-img-wrap {
+  height: 180px;
+}
+
+.service-info {
+  padding: 20px;
+}
+
+.service-info h3 {
+  font-size: 1.05rem;
+}
+
+.service-info-full {
+  padding: 22px;
+}
+
+
+/* ----------------------------------------------------------------
+   ABOUT US – Mobile: single column
+---------------------------------------------------------------- */
+
+.section-about {
+  padding: 48px 0;
+}
+
+.about-grid {
+  grid-template-columns: 1fr;
+  gap: 36px;
+}
+
+.about-text h3 {
+  font-size: 1.15rem;
+}
+
+.about-stats {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.stat-card {
+  padding: 20px 12px;
+}
+
+.stat-number {
+  font-size: 2rem;
+}
+
+
+/* ----------------------------------------------------------------
+   CONTACT US – Mobile: single column
+---------------------------------------------------------------- */
+
+.section-contact {
+  padding: 48px 0;
+}
+
+.contact-grid {
+  grid-template-columns: 1fr;
+  gap: 36px;
+}
+
+.contact-form-wrap {
+  padding: 24px 20px;
+  border-radius: 16px;
+}
+
+.contact-form-wrap h3 {
+  font-size: 1.2rem;
+}
+
+.whatsapp-btn {
+  font-size: .95rem;
+  padding: 14px 24px;
+  width: 100%;
+  justify-content: center;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  font-size: .9rem;
+  padding: 11px 14px;
+}
+
+
+/* ----------------------------------------------------------------
+   FOOTER – Mobile: single column
+---------------------------------------------------------------- */
+
+.footer {
+  padding: 40px 0 0;
+}
+
+.footer-grid {
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.footer-brand p {
+  font-size: .88rem;
+}
+
+.section-title {
+  font-size: 1.7rem;
+}
+
+.section-subtitle {
+  font-size: .95rem;
+  margin-bottom: 32px;
+}

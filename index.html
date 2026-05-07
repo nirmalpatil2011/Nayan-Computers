@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- ============================================================
+         Nayan Computers – Main HTML File
+         Single-page design with four sections:
+         Home | Services | About Us | Contact Us
+    ============================================================ -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Nayan Computers – Your trusted destination for computer sales, laptop repair, and electronics dealership." />
+    <title>Nayan Computers</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Mobile Stylesheet – only loads for screens <= 768px -->
+    <link rel="stylesheet" href="mobile.css" media="(max-width: 768px)" />
+  </head>
+
+  <body>
+
+    <!-- ============================================================
+         NAVIGATION BAR
+    ============================================================ -->
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+
+        <!-- Logo -->
+        <a href="#home" class="nav-logo">
+          <img src="logo.png" alt="Nayan Computers Logo" class="logo-img" />
+          <span class="logo-text">Nayan Computers</span>
+        </a>
+
+        <!-- Mobile Hamburger Toggle (CSS-only using checkbox) -->
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="hamburger" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <!-- Navigation Links -->
+        <nav class="nav-menu">
+          <a href="#home"    class="nav-link">Home</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#about"   class="nav-link">About Us</a>
+          <a href="#contact" class="nav-link">Contact</a>
+          <a href="https://wa.me/919763399881" target="_blank" class="nav-cta">
+            WhatsApp Us
+          </a>
+        </nav>
+
+      </div>
+    </header>
+
+
+    <!-- ============================================================
+         HOME SECTION
+    ============================================================ -->
+    <section id="home" class="section-home">
+
+      <!-- ── IMAGE CAROUSEL ─────────────────────────────────── -->
+      <div class="carousel" aria-label="Featured computer images">
+
+        <!-- Slides -->
+        <div class="carousel-track">
+          <div class="carousel-slide slide-1">
+            <img src="hero1.png" alt="Modern desktop computer setup" />
+            <div class="slide-caption">
+              <h2>Premium Desktop Computers</h2>
+              <p>Powerful setups for work, gaming and creativity</p>
+              <a href="#services" class="btn-primary">Explore Services</a>
+            </div>
+          </div>
+
+          <div class="carousel-slide slide-2">
+            <img src="hero2.png" alt="Premium laptop" />
+            <div class="slide-caption">
+              <h2>Top-Brand Laptops</h2>
+              <p>Slim, fast, and built for performance</p>
+              <a href="#services" class="btn-primary">View Our Range</a>
+            </div>
+          </div>
+
+          <div class="carousel-slide slide-3">
+            <img src="hero3.png" alt="Computer repair service" />
+            <div class="slide-caption">
+              <h2>Expert Repair Services</h2>
+              <p>Fast, reliable repairs by certified technicians</p>
+              <a href="#contact" class="btn-primary">Book a Repair</a>
+            </div>
+          </div>
+
+          <div class="carousel-slide slide-4">
+            <img src="hero4.png" alt="Electronics store" />
+            <div class="slide-caption">
+              <h2>Dealership &amp; Bulk Supply</h2>
+              <p>Authorized dealer for computers, laptops &amp; electronics</p>
+              <a href="#contact" class="btn-primary">Get a Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carousel Indicators -->
+        <div class="carousel-dots">
+          <span class="dot dot-1"></span>
+          <span class="dot dot-2"></span>
+          <span class="dot dot-3"></span>
+          <span class="dot dot-4"></span>
+        </div>
+
+      </div><!-- /carousel -->
+
+
+      <!-- ── WELCOME BANNER ──────────────────────────────────── -->
+      <div class="welcome-banner">
+        <div class="container">
+          <h1 class="welcome-title">Welcome to <span>Nayan Computers</span></h1>
+          <p class="welcome-sub">Your one-stop destination for computers, laptops, repairs, and electronics dealership in India.</p>
+          <div class="welcome-badges">
+            <div class="badge"><span class="badge-icon">✓</span> Trusted Service</div>
+            <div class="badge"><span class="badge-icon">✓</span> Expert Technicians</div>
+            <div class="badge"><span class="badge-icon">✓</span> Competitive Prices</div>
+            <div class="badge"><span class="badge-icon">✓</span> Bulk Supply Available</div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ── CUSTOMER REVIEWS ────────────────────────────────── -->
+      <div class="reviews-section">
+        <div class="container">
+          <h2 class="section-title">What Our Customers Say</h2>
+          <p class="section-subtitle">Thousands of happy customers trust Nayan Computers</p>
+
+          <div class="reviews-grid">
+
+            <!-- Review 1 -->
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Got my laptop repaired within a day! The technicians were professional and the pricing was very fair. Highly recommend Nayan Computers!"</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar">RK</div>
+                <div>
+                  <div class="reviewer-name">Rahul Kulkarni</div>
+                  <div class="reviewer-location">Pune, Maharashtra</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Bought a new desktop from Nayan Computers. Best price in the market and they helped me set it up completely. Amazing after-sale support!"</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar">PS</div>
+                <div>
+                  <div class="reviewer-name">Priya Sharma</div>
+                  <div class="reviewer-location">Mumbai, Maharashtra</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"They supplied 20 laptops for our office at a very competitive bulk price. Delivery was on time and every laptop was in perfect condition. 5 stars!"</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar">AM</div>
+                <div>
+                  <div class="reviewer-name">Ankit Mehta</div>
+                  <div class="reviewer-location">Nashik, Maharashtra</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 4 -->
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"My computer wouldn't start. Nayan Computers diagnosed and fixed it the same day! Very skilled team. Will definitely come back for any future needs."</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar">SJ</div>
+                <div>
+                  <div class="reviewer-name">Suresh Joshi</div>
+                  <div class="reviewer-location">Nagpur, Maharashtra</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 5 -->
+            <div class="review-card">
+              <div class="review-stars">★★★★☆</div>
+              <p class="review-text">"Great variety of laptops to choose from. The staff patiently explained each model's features. Got exactly what I needed at a great price. Very happy!"</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar">ND</div>
+                <div>
+                  <div class="reviewer-name">Neha Desai</div>
+                  <div class="reviewer-location">Aurangabad, Maharashtra</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 6 -->
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Nayan Computers is the only place I trust for all my computer needs. They've repaired multiple devices for me over the years. Always honest and fast!"</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar">VT</div>
+                <div>
+                  <div class="reviewer-name">Vijay Tiwari</div>
+                  <div class="reviewer-location">Solapur, Maharashtra</div>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- /reviews-grid -->
+        </div>
+      </div><!-- /reviews-section -->
+
+    </section><!-- /home -->
+
+
+    <!-- ============================================================
+         SERVICES SECTION
+    ============================================================ -->
+    <section id="services" class="section-services">
+      <div class="container">
+
+        <h2 class="section-title light">Our Services</h2>
+        <p class="section-subtitle light">Everything you need under one roof</p>
+
+        <div class="services-grid">
+
+          <!-- Service 1: Computer Repair -->
+          <div class="service-card">
+            <div class="service-img-wrap">
+              <img src="service-repair.png" alt="Computer Repair" class="service-img" />
+            </div>
+            <div class="service-info">
+              <div class="service-icon">🖥️</div>
+              <h3>Computer Repair &amp; Servicing</h3>
+              <p>Comprehensive desktop and tower PC repairs — hardware diagnosis, component replacement, virus removal, OS reinstallation, and performance tuning by certified technicians.</p>
+              <a href="#contact" class="btn-service">Book Now</a>
+            </div>
+          </div>
+
+          <!-- Service 2: Laptop Repair -->
+          <div class="service-card">
+            <div class="service-img-wrap">
+              <img src="service-laptop.png" alt="Laptop Repair" class="service-img" />
+            </div>
+            <div class="service-info">
+              <div class="service-icon">💻</div>
+              <h3>Laptop Repair &amp; Preparation</h3>
+              <p>Screen replacements, keyboard fixes, battery replacements, hinge repairs, software setup, and full laptop refurbishment. We service all major brands: Dell, HP, Lenovo, Asus, Acer, Apple.</p>
+              <a href="#contact" class="btn-service">Book Now</a>
+            </div>
+          </div>
+
+          <!-- Service 3: Bulk Supply -->
+          <div class="service-card">
+            <div class="service-img-wrap">
+              <img src="service-bulk.png" alt="Bulk Supply" class="service-img" />
+            </div>
+            <div class="service-info">
+              <div class="service-icon">📦</div>
+              <h3>Bulk Computer &amp; Laptop Supply</h3>
+              <p>Large-scale supply of desktops, laptops, and peripherals for offices, schools, colleges, and businesses. Competitive pricing for bulk orders with warranty and post-sale support.</p>
+              <a href="#contact" class="btn-service">Get a Quote</a>
+            </div>
+          </div>
+
+          <!-- Service 4: Dealership -->
+          <div class="service-card service-card-plain">
+            <div class="service-info-full">
+              <div class="service-icon">🏪</div>
+              <h3>Dealership – Computers &amp; Laptops</h3>
+              <p>Authorized dealership for top-brand computers, laptops, printers, and electronic accessories. Genuine products at best-in-market prices with full manufacturer warranty.</p>
+              <a href="#contact" class="btn-service">Contact Us</a>
+            </div>
+          </div>
+
+          <!-- Service 5: Data Recovery -->
+          <div class="service-card service-card-plain">
+            <div class="service-info-full">
+              <div class="service-icon">💾</div>
+              <h3>Data Recovery &amp; Backup</h3>
+              <p>Professional data recovery from crashed hard drives, corrupted SSDs, and damaged storage media. We also set up secure backup solutions to protect your valuable data.</p>
+              <a href="#contact" class="btn-service">Learn More</a>
+            </div>
+          </div>
+
+          <!-- Service 6: Networking -->
+          <div class="service-card service-card-plain">
+            <div class="service-info-full">
+              <div class="service-icon">🌐</div>
+              <h3>Networking &amp; Wi-Fi Setup</h3>
+              <p>Home and office networking solutions — router configuration, Wi-Fi range extension, LAN cabling, and network troubleshooting for fast and reliable internet connectivity.</p>
+              <a href="#contact" class="btn-service">Learn More</a>
+            </div>
+          </div>
+
+          <!-- Service 7: CCTV & Accessories -->
+          <div class="service-card service-card-plain">
+            <div class="service-info-full">
+              <div class="service-icon">📷</div>
+              <h3>CCTV &amp; Electronics Accessories</h3>
+              <p>Supply and installation of CCTV cameras, printers, scanners, UPS systems, keyboards, mice, and all computer peripherals. Quality products from trusted brands at competitive rates.</p>
+              <a href="#contact" class="btn-service">Shop Now</a>
+            </div>
+          </div>
+
+        </div><!-- /services-grid -->
+      </div>
+    </section><!-- /services -->
+
+
+    <!-- ============================================================
+         ABOUT US SECTION
+    ============================================================ -->
+    <section id="about" class="section-about">
+      <div class="container">
+
+        <h2 class="section-title">About Nayan Computers</h2>
+        <p class="section-subtitle">Our story, our mission, our commitment</p>
+
+        <div class="about-grid">
+
+          <!-- About Text -->
+          <div class="about-text">
+            <h3>Who We Are</h3>
+            <p>
+              Nayan Computers is a trusted name in the computer and electronics industry, serving customers across Maharashtra with dedication and expertise. Founded with a vision to make quality technology accessible to everyone, we have grown into a comprehensive technology solutions provider.
+            </p>
+            <p>
+              Our team of skilled technicians and sales experts brings years of hands-on experience to every interaction. Whether you need a new laptop for your studies, a powerful workstation for your business, or an urgent repair for your device — we have you covered.
+            </p>
+            <p>
+              We pride ourselves on honest pricing, fast turnaround times, and exceptional customer service. Our clients range from individual students and home users to large corporations and educational institutions seeking bulk procurement.
+            </p>
+
+            <h3>Our Mission</h3>
+            <p>
+              To empower individuals and businesses with reliable, affordable, and high-performance technology solutions — backed by expert guidance and genuine after-sales support.
+            </p>
+
+            <h3>Why Choose Us?</h3>
+            <ul class="about-list">
+              <li>✓ Certified and experienced repair technicians</li>
+              <li>✓ Authorized dealership for all major brands</li>
+              <li>✓ Transparent pricing – no hidden charges</li>
+              <li>✓ Quick turnaround for repairs (same-day available)</li>
+              <li>✓ Bulk supply with corporate pricing</li>
+              <li>✓ Genuine spare parts and accessories</li>
+              <li>✓ Dedicated after-sales support</li>
+            </ul>
+          </div>
+
+          <!-- About Stats -->
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-number">5+</div>
+              <div class="stat-label">Years of Experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">2000+</div>
+              <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">500+</div>
+              <div class="stat-label">Devices Repaired</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">50+</div>
+              <div class="stat-label">Corporate Clients</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">7</div>
+              <div class="stat-label">Services Offered</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Satisfaction Guarantee</div>
+            </div>
+          </div>
+
+        </div><!-- /about-grid -->
+      </div>
+    </section><!-- /about -->
+
+
+    <!-- ============================================================
+         CONTACT US SECTION
+    ============================================================ -->
+    <section id="contact" class="section-contact">
+      <div class="container">
+
+        <h2 class="section-title light">Contact Us</h2>
+        <p class="section-subtitle light">We're here to help – reach out to us anytime</p>
+
+        <div class="contact-grid">
+
+          <!-- Contact Info -->
+          <div class="contact-info">
+
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <h4>Call Us</h4>
+                <a href="tel:+919763399881" class="contact-link">+91 97633 99881</a>
+                <p class="contact-note">Available Mon – Sat, 9 AM – 8 PM</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">💬</div>
+              <div>
+                <h4>WhatsApp</h4>
+                <a href="https://wa.me/919763399881" target="_blank" class="contact-link">+91 97633 99881</a>
+                <p class="contact-note">Chat with us for quick support</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <h4>Visit Us</h4>
+                <p class="contact-note">Maharashtra, India<br />(Exact address available on WhatsApp)</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">🕐</div>
+              <div>
+                <h4>Working Hours</h4>
+                <p class="contact-note">Monday – Saturday: 9 AM – 8 PM<br />Sunday: Closed</p>
+              </div>
+            </div>
+
+            <!-- WhatsApp CTA Button -->
+            <a href="https://wa.me/919763399881"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="whatsapp-btn">
+              <!-- WhatsApp icon (SVG inline) -->
+              <svg class="whatsapp-icon" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 0C7.164 0 0 7.163 0 16c0 2.825.737 5.476 2.025 7.775L0 32l8.452-2.012A15.94 15.94 0 0016 32c8.836 0 16-7.164 16-16S24.836 0 16 0zm8.284 22.716c-.352.988-2.047 1.888-2.82 2.008-.72.112-1.633.16-2.632-.166-.606-.196-1.384-.458-2.376-.897-4.18-1.804-6.912-5.998-7.12-6.274-.208-.276-1.7-2.26-1.7-4.31s1.076-3.058 1.458-3.476c.382-.417.832-.521 1.11-.521.278 0 .556.003.8.015.256.013.599-.097.937.716.348.832 1.182 2.88 1.286 3.088.104.209.173.452.035.73-.139.277-.208.45-.416.693-.209.243-.44.543-.627.73-.208.207-.424.432-.183.847.243.416 1.08 1.784 2.318 2.89 1.592 1.419 2.934 1.857 3.35 2.065.416.208.658.173.9-.104.243-.278 1.04-1.214 1.317-1.63.278-.416.556-.347.937-.208.382.139 2.43 1.146 2.847 1.354.416.208.693.312.797.486.104.174.104.997-.248 1.985z"/>
+              </svg>
+              Chat on WhatsApp
+            </a>
+
+          </div><!-- /contact-info -->
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrap">
+            <h3>Send Us a Message</h3>
+            <form class="contact-form" onsubmit="handleForm(event)">
+
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+              </div>
+
+              <div class="form-group">
+                <label for="service">Service Required</label>
+                <select id="service" name="service">
+                  <option value="">— Select a Service —</option>
+                  <option>Computer Repair</option>
+                  <option>Laptop Repair</option>
+                  <option>Bulk Supply / Dealership</option>
+                  <option>Data Recovery</option>
+                  <option>Networking Setup</option>
+                  <option>CCTV / Accessories</option>
+                  <option>Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Describe your requirement..."></textarea>
+              </div>
+
+              <button type="submit" class="btn-submit">Send Message</button>
+              <div id="form-success" class="form-success" style="display:none">
+                ✓ Thank you! We will contact you shortly via WhatsApp or call.
+              </div>
+
+            </form>
+          </div><!-- /contact-form-wrap -->
+
+        </div><!-- /contact-grid -->
+      </div>
+    </section><!-- /contact -->
+
+
+    <!-- ============================================================
+         FOOTER
+    ============================================================ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+
+          <div class="footer-brand">
+            <img src="logo.png" alt="Nayan Computers" class="footer-logo" />
+            <p>Nayan Computers – Trusted technology solutions for individuals, businesses, and institutions across Maharashtra.</p>
+          </div>
+
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-contact">
+            <h4>Get in Touch</h4>
+            <p>📞 <a href="tel:+919763399881">+91 97633 99881</a></p>
+            <p>💬 <a href="https://wa.me/919763399881" target="_blank">WhatsApp Us</a></p>
+            <p>📍 Maharashtra, India</p>
+          </div>
+
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Nayan Computers. All rights reserved.</p>
+          <p>Designed and developed by <b><strong style="color:#f59e0b;">Nirmal Creations</strong></b></p>
+        </div>
+      </div>
+    </footer>
+
+
+    <!-- ============================================================
+         INLINE SCRIPT – Only for form submission (not a framework)
+         Form redirects to WhatsApp with pre-filled message.
+    ============================================================ -->
+    <script>
+      /* Handle contact form submission – opens WhatsApp with details */
+      function handleForm(e) {
+        e.preventDefault();
+        var name    = document.getElementById('name').value;
+        var phone   = document.getElementById('phone').value;
+        var service = document.getElementById('service').value || 'General Inquiry';
+        var message = document.getElementById('message').value;
+
+        var waText  = encodeURIComponent(
+          'Hello Nayan Computers!\n\n' +
+          'Name: ' + name + '\n' +
+          'Phone: ' + phone + '\n' +
+          'Service: ' + service + '\n' +
+          'Message: ' + message
+        );
+
+        /* Show success banner */
+        document.getElementById('form-success').style.display = 'block';
+
+        /* Open WhatsApp after short delay */
+        setTimeout(function() {
+          window.open('https://wa.me/919763399881?text=' + waText, '_blank');
+        }, 800);
+      }
+
+      /* Highlight active nav link on scroll */
+      window.addEventListener('scroll', function () {
+        var sections = ['home', 'services', 'about', 'contact'];
+        var scrollPos = window.scrollY + 80;
+        sections.forEach(function(id) {
+          var el = document.getElementById(id);
+          if (el && el.offsetTop <= scrollPos && el.offsetTop + el.offsetHeight > scrollPos) {
+            document.querySelectorAll('.nav-link').forEach(function(link) {
+              link.classList.remove('active');
+            });
+            var active = document.querySelector('.nav-link[href="#' + id + '"]');
+            if (active) active.classList.add('active');
+          }
+        });
+
+        /* Sticky navbar shadow */
+        if (window.scrollY > 10) {
+          document.getElementById('navbar').classList.add('scrolled');
+        } else {
+          document.getElementById('navbar').classList.remove('scrolled');
+        }
+      });
+    </script>
+
+  </body>
+</html>
